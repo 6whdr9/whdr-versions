@@ -1,0 +1,47 @@
+{
+  "whdr_auction": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_bank": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_documents": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_government": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_hud": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_management": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_market": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_scoreboard": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_vehicleshop": {
+    "version": "1.0.0",
+    "changelog": "Initial release",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  }
+}
