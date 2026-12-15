@@ -1,7 +1,12 @@
 {
   "whdr_chat": {
+    "version": "1.0.1",
+    "changelog": "GTA V Enhanced (Gen9) dual-target support & whdr_themes integration updates",
+    "download": "https://portal.cfx.re/assets/granted-assets"
+  },
+  "whdr_themes": {
     "version": "1.0.0",
-    "changelog": "Initial release",
+    "changelog": "Initial release — 29 Live UI Themes, Custom Audio & SFX Studio & Cross-Resource Sync",
     "download": "https://portal.cfx.re/assets/granted-assets"
   }
 }
